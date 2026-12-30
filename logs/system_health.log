@@ -1,0 +1,48 @@
+================================
+     SYSTEM HEALTH MONITOR
+================================
+
+Hostname:
+LAPTOP-IJPERFR0
+
+Current Date:
+Wed Dec 30 08:27:48 UTC 2026
+
+Uptime:
+ 08:27:48 up 23 min,  1 user,  load average: 0.11, 0.11, 0.09
+
+CPU Usage:
+%Cpu(s):  0.0 us,  1.4 sy,  0.0 ni, 98.6 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+
+Memory Usage:
+               total        used        free      shared  buff/cache   available
+Mem:           3.7Gi       439Mi       3.0Gi       4.1Mi       320Mi       3.2Gi
+Swap:          1.0Gi          0B       1.0Gi
+
+Disk Usage:
+Filesystem      Size  Used Avail Use% Mounted on
+none            1.9G     0  1.9G   0% /usr/lib/modules/6.18.58.1-microsoft-standard-WSL2
+/dev/sdb         97M   97M     0 100% /usr/src/linux-headers-6.18.58.1-microsoft-standard-WSL2
+none            1.9G  4.0K  1.9G   1% /mnt/wsl
+drivers         152G  130G   22G  86% /usr/lib/wsl/drivers
+/dev/sdd       1007G  1.7G  954G   1% /
+none            1.9G   36K  1.9G   1% /mnt/wslg
+none            1.9G     0  1.9G   0% /usr/lib/wsl/lib
+rootfs          1.9G  3.4M  1.9G   1% /init
+none            1.9G  528K  1.9G   1% /run
+none            1.9G     0  1.9G   0% /run/lock
+none            1.9G     0  1.9G   0% /run/shm
+none            1.9G   80K  1.9G   1% /mnt/wslg/versions.txt
+none            1.9G   80K  1.9G   1% /mnt/wslg/doc
+C:\             152G  130G   22G  86% /mnt/c
+D:\             109G  2.1G  107G   2% /mnt/d
+E:\             108G  4.4G  104G   5% /mnt/e
+F:\             108G  6.4G  102G   6% /mnt/f
+tmpfs           1.9G     0  1.9G   0% /tmp
+none            1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+none            1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+none            1.0M     0  1.0M   0% /run/credentials/getty@tty1.service
+tmpfs           376M   12K  376M   1% /run/user/1000
+
+System Health Check Completed!
+================================
